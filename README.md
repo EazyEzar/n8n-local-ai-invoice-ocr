@@ -2,6 +2,9 @@
 
 An automated n8n workflow for hands-off invoice and receipt data extraction from Google Drive to Airtable, powered by local Ollama AI models.
 
+**🔗 [View this workflow on n8n](https://n8n.io/workflows/10405)**  
+**👤 [Created by Ehsan](https://n8n.io/creators/ehsan-z/)**
+
 ---
 
 ## ✨ Overview
