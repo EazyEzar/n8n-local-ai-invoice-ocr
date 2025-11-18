@@ -5,6 +5,8 @@ An automated n8n workflow for hands-off invoice and receipt data extraction from
 **🔗 [View this workflow on n8n](https://n8n.io/workflows/10405)**  
 **👤 [Created by Ehsan](https://n8n.io/creators/ehsan-z/)**
 
+**🚀 Try n8n:** [Get started with n8n](https://n8n.partnerlinks.io/spkrs32edelt)
+
 ---
 
 ## ✨ Overview
